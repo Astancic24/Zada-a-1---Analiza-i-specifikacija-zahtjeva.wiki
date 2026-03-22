@@ -112,6 +112,8 @@
        Način provjere: Ukoliko korisnik može vidjeti prikaz izvještaja za radni nalog koji nije prema statusu završeni, rezultat je neuspješan prikaz izvještaja. U slučaju da korisnik prikaz izvještaja može vidjeti samo za radne naloge koji su po statusu završeni, rezultat je uspješan prikaz izvještaja
        Prioritet(1-6):5
        Izvor: Firma za servisiranje veš mašina
+       Skica:
+<img width="953" height="740" alt="image" src="https://github.com/user-attachments/assets/0c34aa0e-3777-4dad-9e4a-684540c13de2" />
 
 ### Zahtjev 8
        Identifikator: FZ8
@@ -146,3 +148,9 @@
            Svi zahtjevi su navedeni i opisani.
 
 ## Skica
+<img width="953" height="740" alt="image" src="https://github.com/user-attachments/assets/2b97b742-4128-4adb-8354-0a1203a3f5ea" />
+<img width="937" height="746" alt="image" src="https://github.com/user-attachments/assets/11371bfb-eb22-40b5-b34b-8d96f4607898" />
+<img width="939" height="746" alt="image" src="https://github.com/user-attachments/assets/ab125be8-d91c-416a-94e4-529080de88be" />
+<img width="1152" height="778" alt="veš maišneee" src="https://github.com/user-attachments/assets/9e994e15-16c1-4f24-b852-37db2247093e" />
+<img width="1152" height="752" alt="mašinaaa" src="https://github.com/user-attachments/assets/f35ab654-d8d5-4ea3-83d0-3c704fe541b8" />
+
