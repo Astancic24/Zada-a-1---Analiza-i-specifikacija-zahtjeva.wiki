@@ -66,7 +66,11 @@
        Način provjere: U slučaju da korisnik unese sve podatke potrebne za radni nalog, rezultat će biti uspješno kreiran radni nalog. U slučaju da korisnik ne unese neke podatke koji su potrebni za radni nalog, rezultat će biti neuspješno kreiran radni nalog.
        Prioritet(1-6):1
        Izvor: Firma za servisiranje veš mašina
-       Skica:![alt](url)
+       Skica:
+<img width="1152" height="778" alt="veš maišneee" src="https://github.com/user-attachments/assets/b258b6ba-fb39-4688-9833-86fd0877c1e9" />
+<img width="1152" height="752" alt="mašinaaa" src="https://github.com/user-attachments/assets/6e113252-2e6f-4602-abab-14035d0bdaa2" />
+
+
 
 
 ### Zahtjev 3
