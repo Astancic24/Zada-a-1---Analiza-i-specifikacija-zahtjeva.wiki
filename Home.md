@@ -66,6 +66,8 @@
        Način provjere: U slučaju da korisnik unese sve podatke potrebne za radni nalog, rezultat će biti uspješno kreiran radni nalog. U slučaju da korisnik ne unese neke podatke koji su potrebni za radni nalog, rezultat će biti neuspješno kreiran radni nalog.
        Prioritet(1-6):1
        Izvor: Firma za servisiranje veš mašina
+       Skica:![alt](url)
+
 
 ### Zahtjev 3
        Identifikator: FZ3
@@ -138,3 +140,5 @@
 
    ### 4.6 Ostalo
            Svi zahtjevi su navedeni i opisani.
+
+## Skica
