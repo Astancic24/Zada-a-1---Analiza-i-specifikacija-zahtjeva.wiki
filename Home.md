@@ -30,7 +30,7 @@
 ## 2. Općeniti opis
 
    ### 2.1 Perspektiva proizvoda
-           Softver URNA je samostalno novo softversko rješenje koje zamjenjuje ručni proces upravljanja radnim nalozima. Softver je koristi bazu podataka firme.
+           Softver URNA je samostalno novo softversko rješenje koje zamjenjuje ručni proces upravljanja radnim nalozima. Softver  koristi bazu podataka firme. Softver ne koristi nikakva vanjska hardver rješenja. 
 
    ### 2.2 Funkcije proizvoda
            Softver URNA sadržavati će sljedeće funkcije: 
@@ -58,6 +58,7 @@
        Način provjere: U slučaju kada korisnik unese točne podatke za prijavu, rezultat je uspješna prijava. U slučaju kada korisnik unese netočne podatke za prijavu, rezultat je neuspješna prijava. 
        Prioritet(1-6):1
        Izvor: Firma za servisiranje veš mašina
+<img width="801" height="315" alt="image" src="https://github.com/user-attachments/assets/9cd9598a-7c1a-4cca-9c32-17d7c256e72d" />
 
    ### Zahtjev 2
        Identifikator: FZ2
@@ -66,9 +67,8 @@
        Način provjere: U slučaju da korisnik unese sve podatke potrebne za radni nalog, rezultat će biti uspješno kreiran radni nalog. U slučaju da korisnik ne unese neke podatke koji su potrebni za radni nalog, rezultat će biti neuspješno kreiran radni nalog.
        Prioritet(1-6):1
        Izvor: Firma za servisiranje veš mašina
-       Skica:
-<img width="1152" height="778" alt="veš maišneee" src="https://github.com/user-attachments/assets/b258b6ba-fb39-4688-9833-86fd0877c1e9" />
-<img width="1152" height="752" alt="mašinaaa" src="https://github.com/user-attachments/assets/6e113252-2e6f-4602-abab-14035d0bdaa2" />
+       
+<img width="864" height="403" alt="image" src="https://github.com/user-attachments/assets/ec09a066-b633-4231-9ee3-b1dfd3374837" />
 
 
 
@@ -80,6 +80,7 @@
        Način provjere: Kada serviser uđe u softver, može vidjeti samo radne naloge koji su njemu dodijeljeni. Ukoliko vidi naloge koji su dodijeljeni drugim serviserima, rezultat je greška u softveru.
        Prioritet(1-6):2
        Izvor: Firma za servisiranje veš mašina
+<img width="845" height="393" alt="image" src="https://github.com/user-attachments/assets/03482cd8-4281-4994-b36d-7093df98439a" />
 
 ### Zahtjev 4
        Identifikator: FZ4 
@@ -112,8 +113,7 @@
        Način provjere: Ukoliko korisnik može vidjeti prikaz izvještaja za radni nalog koji nije prema statusu završeni, rezultat je neuspješan prikaz izvještaja. U slučaju da korisnik prikaz izvještaja može vidjeti samo za radne naloge koji su po statusu završeni, rezultat je uspješan prikaz izvještaja
        Prioritet(1-6):5
        Izvor: Firma za servisiranje veš mašina
-       Skica:
-<img width="953" height="740" alt="image" src="https://github.com/user-attachments/assets/0c34aa0e-3777-4dad-9e4a-684540c13de2" />
+       
 
 ### Zahtjev 8
        Identifikator: FZ8
@@ -148,9 +148,13 @@
            Svi zahtjevi su navedeni i opisani.
 
 ## Skica
-<img width="953" height="740" alt="image" src="https://github.com/user-attachments/assets/2b97b742-4128-4adb-8354-0a1203a3f5ea" />
-<img width="937" height="746" alt="image" src="https://github.com/user-attachments/assets/11371bfb-eb22-40b5-b34b-8d96f4607898" />
-<img width="939" height="746" alt="image" src="https://github.com/user-attachments/assets/ab125be8-d91c-416a-94e4-529080de88be" />
-<img width="1152" height="778" alt="veš maišneee" src="https://github.com/user-attachments/assets/9e994e15-16c1-4f24-b852-37db2247093e" />
-<img width="1152" height="752" alt="mašinaaa" src="https://github.com/user-attachments/assets/f35ab654-d8d5-4ea3-83d0-3c704fe541b8" />
+<img width="801" height="315" alt="image" src="https://github.com/user-attachments/assets/e3252e7b-0678-40e3-8971-08ad7002c19e" />
+<img width="845" height="393" alt="image" src="https://github.com/user-attachments/assets/e269a4a0-84ad-44e4-9bb0-5975799281c4" />
+<img width="864" height="403" alt="image" src="https://github.com/user-attachments/assets/efe23631-9822-4bc4-a5db-9092f1e18827" />
+<img width="864" height="321" alt="image" src="https://github.com/user-attachments/assets/bcab74a5-73cf-4e7c-8b19-016cc80f7192" />
+<img width="902" height="265" alt="image" src="https://github.com/user-attachments/assets/8971e001-d021-4c3c-a21e-4dba1ab0955f" />
+<img width="853" height="283" alt="image" src="https://github.com/user-attachments/assets/a239b5e8-ff55-4801-9dd5-f79f610ec6a2" />
+<img width="834" height="354" alt="image" src="https://github.com/user-attachments/assets/fcf48958-a1d5-4bd7-bedb-a48999af5ffc" />
+<img width="829" height="331" alt="image" src="https://github.com/user-attachments/assets/4b63507f-b0a3-4278-9d95-9821a23ad0cf" />
+
 
